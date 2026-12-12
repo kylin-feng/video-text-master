@@ -1,0 +1,12 @@
+bilibili_credentials.txt
+ffmpeg.exe
+ffmpeg
+downloads/
+result/
+sucai/
+dist/
+build/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
