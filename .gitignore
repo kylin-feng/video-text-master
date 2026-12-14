@@ -1,12 +1,32 @@
+# 运行期产生的文件
 bilibili_credentials.txt
 ffmpeg.exe
+ffprobe.exe
 ffmpeg
+ffprobe
 downloads/
 result/
 sucai/
+polish/
+*.part
+*.part.*
+*.part.mp4
+
+# 构建产物
 dist/
 build/
+*.egg-info/
+*.spec
+
+# Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# 本地配置
 .env
 .DS_Store

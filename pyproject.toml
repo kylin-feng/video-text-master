@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-text-master"
+version = "1.0.1"
+description = "本地音视频转文字：ffmpeg + Whisper，可选 SiliconFlow 润色"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "kylin-feng" }]
+keywords = ["whisper", "speech-to-text", "ffmpeg", "subtitle", "bilibili"]
+classifiers = [
+    "Environment :: Console",
+    "Environment :: X11 Applications",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "openai-whisper>=20231117,<2027",
+    "torch>=2.0,<3",
+    "requests>=2.31,<3",
+]
+
+[project.optional-dependencies]
+download = [
+    "bilibili-api-python>=16,<20",
+    "selenium>=4.15,<5",
+]
+build = ["pyinstaller>=6,<7"]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+video-text-master = "video_text_master.cli:main"
+video-text-master-polish = "video_text_master.polish_cli:main"
+video-text-master-download = "video_text_master.download_cli:main"
+
+[tool.setuptools.packages.find]
+include = ["video_text_master*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

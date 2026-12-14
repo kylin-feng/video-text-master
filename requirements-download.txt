@@ -1,0 +1,4 @@
+# 可选：B 站下载脚本 down.py 的依赖（还需要本机安装 Chrome）
+requests>=2.31,<3
+bilibili-api-python>=16,<20
+selenium>=4.15,<5

@@ -112,6 +112,14 @@
             box-shadow: 0 6px 25px rgba(255, 95, 31, 0.3);
         }
 
+        .note {
+            margin-top: 24px;
+            color: #777;
+            font-size: 14px;
+            max-width: 720px;
+            line-height: 1.7;
+        }
+
         @media (max-width: 768px) {
             .features {
                 flex-direction: column;
@@ -136,38 +144,36 @@
 <body>
     <section class="hero">
         <h1>视频文本转换大师</h1>
-        <p class="subtitle">让视频内容快速转换为文字，支持智能排序和AI总结</p>
-        
+        <p class="subtitle">本地把音视频转成文字：ffmpeg 抽音轨，Whisper 转写，可选 AI 润色。默认不上传音视频。</p>
+
         <div class="features">
-            <div class="feature">10MB 以内文件秒开</div>
-            <div class="feature">无需登录，数据安全</div>
-            <div class="feature">智能排序优化</div>
+            <div class="feature">本地转写，音视频不出本机</div>
+            <div class="feature">CPU / NVIDIA CUDA 自适应</div>
+            <div class="feature">批量处理，失败自动继续</div>
         </div>
 
         <div class="steps">
             <div class="step">
                 <div class="step-number">1</div>
-                <span>上传视频</span>
+                <span>选择音视频</span>
             </div>
             <div class="step-divider"></div>
             <div class="step">
                 <div class="step-number">2</div>
-                <span>选择大模型</span>
+                <span>选择 Whisper 模型</span>
             </div>
             <div class="step-divider"></div>
             <div class="step">
                 <div class="step-number">3</div>
-                <span>查看原文/AI总结</span>
+                <span>导出 txt / 可选润色</span>
             </div>
         </div>
 
-        <a href="https://web-1306902317.cos.ap-beijing.myqcloud.com/%E8%A7%86%E9%A2%91%E6%96%87%E6%9C%AC%E8%BD%AC%E6%8D%A2%E5%A4%A7%E5%B8%88.exe" class="download-btn" id="downloadBtn" download>下载最新版本 V1.0</a>
+        <a href="https://github.com/kylin-feng/video-text-master" class="download-btn">查看源码与发布页</a>
+        <p class="note">
+            发布页提供的是用 build_exe.py 构建的 Windows 文件夹版；如果暂时没有可用构建，
+            可以按 README 从源码运行。首次使用需要 ffmpeg，自行打包时请先阅读安装与许可证说明。
+        </p>
     </section>
-    
-    <script>
-        // 配置下载链接
-        const downloadUrl = 'https://web-1306902317.cos.ap-beijing.myqcloud.com/%E8%A7%86%E9%A2%91%E6%96%87%E6%9C%AC%E8%BD%AC%E6%8D%A2%E5%A4%A7%E5%B8%88.exe';
-        document.getElementById('downloadBtn').href = downloadUrl;
-    </script>
 </body>
 </html>
