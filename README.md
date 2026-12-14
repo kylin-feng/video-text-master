@@ -7,6 +7,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Whisper](https://img.shields.io/badge/ASR-OpenAI%20Whisper-412991)](https://github.com/openai/whisper)
 [![ffmpeg](https://img.shields.io/badge/Media-ffmpeg-007808?logo=ffmpeg&logoColor=white)](https://ffmpeg.org/)
+[![CI](https://github.com/kylin-feng/video-text-master/actions/workflows/ci.yml/badge.svg)](https://github.com/kylin-feng/video-text-master/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
 
 ![工作流程](docs/flow.svg)
