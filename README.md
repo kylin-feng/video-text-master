@@ -5,7 +5,6 @@
 > 本地把音视频转成文字：ffmpeg 抽音轨，Whisper 转写，可选大模型润色。默认全程本地，只有启用 AI 润色时才会把转写文本发送到 SiliconFlow。
 
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![CI](https://github.com/kylin-feng/video-text-master/actions/workflows/ci.yml/badge.svg)](https://github.com/kylin-feng/video-text-master/actions/workflows/ci.yml)
 [![Whisper](https://img.shields.io/badge/ASR-OpenAI%20Whisper-412991)](https://github.com/openai/whisper)
 [![ffmpeg](https://img.shields.io/badge/Media-ffmpeg-007808?logo=ffmpeg&logoColor=white)](https://ffmpeg.org/)
 [![License](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
